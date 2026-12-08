@@ -4,156 +4,71 @@ kind: deck
 display_name: Academic Group Meeting
 display_name_zh: 简约学术组会
 category: scenario
-summary: 论文精读与组会汇报模板：四段导航、四种正文、完整开场与收尾，保留科大蓝标题带、校徽和论文页尾。
-keywords:
-- 学术
-- 组会
-- 论文精读
-- 研究进展
-- 简约
-primary_color: '#004098'
+summary: 科大蓝学术组会与论文精读模板：固定页框与配色，正文和表达自由，排版与文字都尽量像人做的。
+keywords: [学术, 组会, 论文精读, 研究进展, 答辩]
+primary_color: "#004098"
 canvas_format: ppt169
 canvas_width: 1280
 canvas_height: 720
-canvas_viewbox: 0 0 1280 720
-source_canvas_width: 1280
-source_canvas_height: 720
-source_viewbox: 0 0 1280 720
+canvas_viewbox: "0 0 1280 720"
 replication_mode: standard
 native_structure_mode: structured
-page_count: 10
-placeholders:
-  01_cover:
-  - '{{TITLE}}'
-  - '{{SUBTITLE}}'
-  - '{{AUTHOR}}'
-  - '{{DATE}}'
-  02_toc:
-  - '{{TITLE}}'
-  - '{{SUBTITLE}}'
-  - '{{TOC_ITEM_1_TITLE}}'
-  - '{{TOC_ITEM_1_DESC}}'
-  - '{{TOC_ITEM_2_TITLE}}'
-  - '{{TOC_ITEM_2_DESC}}'
-  - '{{TOC_ITEM_3_TITLE}}'
-  - '{{TOC_ITEM_3_DESC}}'
-  - '{{TOC_ITEM_4_TITLE}}'
-  - '{{TOC_ITEM_4_DESC}}'
-  03_chapter:
-  - '{{CHAPTER_TITLE}}'
-  - '{{CHAPTER_CONTEXT}}'
-  - '{{CHAPTER_FIGURE}}'
-  04a_content_figure:
-  - '{{PAGE_TITLE}}'
-  - '{{SOURCE}}'
-  - '{{PAGE_NUM}}'
-  - '{{CONTENT_AREA}}'
-  - '{{FIGURE_AREA}}'
-  - '{{FIGURE_CAPTION}}'
-  - '{{NAV_1}}'
-  - '{{NAV_2}}'
-  - '{{NAV_3}}'
-  - '{{NAV_4}}'
-  04b_content_wide:
-  - '{{PAGE_TITLE}}'
-  - '{{SOURCE}}'
-  - '{{PAGE_NUM}}'
-  - '{{FIGURE_AREA}}'
-  - '{{FIGURE_CAPTION}}'
-  - '{{NAV_1}}'
-  - '{{NAV_2}}'
-  - '{{NAV_3}}'
-  - '{{NAV_4}}'
-  04c_content_compare:
-  - '{{PAGE_TITLE}}'
-  - '{{SOURCE}}'
-  - '{{PAGE_NUM}}'
-  - '{{COLUMN_1_TITLE}}'
-  - '{{COLUMN_1_BODY}}'
-  - '{{COLUMN_2_TITLE}}'
-  - '{{COLUMN_2_BODY}}'
-  - '{{NAV_1}}'
-  - '{{NAV_2}}'
-  - '{{NAV_3}}'
-  - '{{NAV_4}}'
-  04d_content_free:
-  - '{{PAGE_TITLE}}'
-  - '{{SOURCE}}'
-  - '{{PAGE_NUM}}'
-  - '{{CONTENT_AREA}}'
-  - '{{NAV_1}}'
-  - '{{NAV_2}}'
-  - '{{NAV_3}}'
-  - '{{NAV_4}}'
-  05_summary:
-  - '{{PAGE_TITLE}}'
-  - '{{CONTENT_AREA}}'
-  06_references:
-  - '{{PAGE_TITLE}}'
-  - '{{REFERENCES}}'
-  07_ending:
-  - '{{THANK_YOU}}'
-  - '{{ENDING_SUBTITLE}}'
-  - '{{CONTACT_INFO}}'
+page_count: 12
 ---
-# 简约学术组会 — Design Specification
+
+# 简约学术组会
 
 ## I. Template Overview
-用于单篇论文精读与组会报告。模板共10种版式：封面、目录、图文过渡、四种正文、总结、参考文献、尾页。默认叙事为问题与挑战、方法设计、实验对比、结论；具体报告按内容调整。
-视觉设计沿用本仓库 USTC 主题的科大蓝与标识，重新组织组会汇报结构；当前包为1个母版、10个版式。来源与许可见仓库根目录 THIRD_PARTY_NOTICES.md。
+
+用于论文精读、组会汇报、研究进展和答辩。**只固定配色、字体、校徽和正文页框；章节数、页数、讲法顺序和正文怎么排都按研究内容自己定**，不合手时直接从 `04f_content_free.svg` 开始。
 
 ## II. Color Scheme
-| Role | HEX | Use |
-|---|---|---|
-| Primary | #004098 | 标题带、侧栏、导航高亮 |
-| Body | #172B43 | 正文、参考文献 |
-| Secondary | #5E6D80 | 图注和辅助说明 |
-| Field | #EEF3FA | 可替换图表的轻量占位区域 |
-| Rule | #CFD9E6 | 分隔线 |
-| Background | #FFFFFF | 页面背景与反白文字 |
+
+- 主色 `#004098`（科大蓝）：标题带、当前导航、封面/侧栏色带、页脚左区、强调线。
+- 底色 `#FFFFFF`；正文 `#1A2B3C`；次要文字 `#5C6F84`；未选中导航 `#4A627D`。
+- 浅底 `#F4F7FB`（细框 `#DCE5F0`，只给图区、公式带或小块结论打底）；页脚右区 `#DFEAF6`；细线 `#D4DFEC`。
+- 可选强调 `#B84A27`：只在图或表里标一个关键差异或反例，不拿来装饰。
 
 ## III. Typography
-统一字体栈：Arial, Microsoft YaHei, PingFang SC, sans-serif。Latin使用Arial，中文使用Microsoft YaHei；PingFang SC作为Mac预览后备，不嵌入字体。
 
-导出检查：SVG 的后备字体列表不等于 PPTX 内嵌字体，也不保证 Office 使用相同后备字体。制作前检查渲染环境能发现中文字体；换机演示前确认实际使用的字体。Linux 可安装 Noto Sans CJK SC 并在渲染环境中明确替换。对保留手工换行的正文，导出器应保留合理宽度余量，计入中文引号及中英／数字混排的间距；不要统一放大所有文本框、逐页缩字或改动精确占位框来掩盖测量误差。交付前检查实际 PPTX 导出的 PDF，尤其是长标题、中文日期和多行正文。仓库的 `docs/font-rendering.md` 提供环境检查脚本及版本限定的导出器补丁。
-
-| Role | SVG px | PowerPoint pt | Weight |
-|---|---:|---:|---|
-| 封面 / 尾页主标题 | 48 | 36 | Bold |
-| 目录 / 总结侧栏标题 | 44 | 33 | Bold |
-| 参考文献竖排标题 | 40 | 30 | Bold |
-| 章节过渡标题 | 38 | 28.5 | Bold |
-| 正文页标题 | 34 | 25.5 | Bold |
-| 正文 / 栏目小标题 | 28 | 21 | Regular / Bold |
-| 姓名 / 联系信息 | 26 | 19.5 | Regular |
-| 日期 / 参考文献 / 图表占位提示 | 24 | 18 | Regular |
-| 目录描述 | 22 | 16.5 | Regular |
-| 导航 / 图注 | 20 | 15 | Regular；当前导航Bold |
-| 页尾 / 页码 | 18 | 13.5 | Regular |
-正文不整段加粗；仅概念标签或短关键词可用粗体。封面主标题可1–3行，长标题使用1.2倍行距，不把长英文题目强行塞成一行。正文常用行距1.35倍，段落间留0.6倍字号，文献1.4倍行距。图注支持两行。具体实际内容须按框测量，溢出优先拆页或改选布局，不逐页任意缩字。空白是容纳真实图表和研究内容的空间，不要求AI填满。
+字体统一 `Microsoft YaHei, PingFang SC, sans-serif`（Windows 微软雅黑，macOS 苹方，Linux 用 Noto Sans CJK SC）。
+字号（px）：封面/尾页标题 `48` 粗体（副标题 `26`）；目录/章节/总结标题 `44` 粗体；正文标题 `34` 粗体；栏标题 `26–28` 粗体；正文 `24–25`（行距 1.45–1.55）；图注/表格/文献 `19–22`；导航 `19`；页脚 `17`。
 
 ## IV. Signature Design Elements
-封面与尾页：x=32/y=32的完整校名标识（360×60.38），中央y=160–430深蓝横幅，短标题、来源与姓名居中。目录与总结：360px左侧蓝栏，校徽x=32/y=32、64px，标题x=48/y=320。参考文献：右侧340px蓝栏，64px校徽距右/顶32px，标题逐字纵向排列。过渡页：上部文字与图示，下部y=545–675标题蓝带，64px校徽距右32px。
-四种正文：顶部30px四段导航，y=30–98标题带，54px校徽距右32px，底部y=692–720蓝色页尾。独立校徽白底外扩2px。内容页保留可编辑标题、导航、论文出处与页码。默认用左文右图，宽图用上图下文，明确比较用双栏，特殊内容用自由页。不要另外发明流程、公式或实验专用版式。
-导航高亮只由实际章节决定，不能由正文版式决定。手工编辑可复制当前章节的页面再替换内容；切换章节时移动高亮块并调整相应标签颜色。AI生成时，高亮作为Slide-local状态（不要增加或修改同一Layout的固定原子），或为状态显式建立不同Layout身份；不可悄悄改变共享版式结构。
-单位标识、色带为固定版式元素，避免误拖；真实图表应替换object内容区域，保留原始比例、图例与坐标轴。示例文字、图提示、论文出处均须替换，参考文献示例不代表真实条目。
+
+**固定页框（正文 `04*` 统一沿用）**
+- 画布 `1280 × 720`，正文区 `x=48..1232, y=120..672`，和标题 `x=48` 左对齐。
+- 顶部导航 `y=0..30`：全宽按实际章节数等分（通常 3–6 段，不用硬凑 4 段）；当前章 `#004098` 底白字加粗，其余白底 `#4A627D`。
+- 标题带 `y=30..98`：`#004098` 底，左标题、右白底圆衬校徽。
+- 双区页脚 `y=692..720`：`x=640` 分界；左 `#004098` 白字显示单位「大数据分析与应用安徽省重点实验室 · 认知智能全国重点实验室」（可按实际单位在母版修改）；右 `#DFEAF6` 蓝字右对齐本页出处和页码。
+
+**排版与文字原则（像人做的组会，不像 AI 生成）**
+- **版面**：靠对齐、留白、字重和 `1px` 细线分清主次；别把每条文字都装进圆角卡片、彩色色块、阴影或渐变里，不加装饰图标、Emoji 和彩虹标签。浅底 `#F4F7FB` 保持锐角或 `≤2px` 微圆角；数据优先三线表或高清原图（保留比例、坐标轴与图例）；公式或关键结论可用左 `4–5px` 蓝线 + 浅底的 Beamer 样式。
+- **文字**：用组会口头讲论文的平实语气，直说现象、改动、数字和局限。少用套话和空词（如「核心瓶颈」「赋能」「闭环」「显式区分」「机制拆解」「稳定超越」「综上所述」），不硬凑对仗标题或三段式排比，也不把图里已经画明白的东西再逐句复述。一页只讲一件事，留白比塞满好看。
 
 ## V. Page Roster
-| File | Layout / Picker | Editable slot frames (x y w h) |
-|---|---|---|
-| `01_cover.svg` | 01-cover / 封面 | title: 64 180 1152 180; subtitle: 80 370 1120 50; author: 80 475 1120 45; date: 80 530 1120 42 |
-| `02_toc.svg` | 02-toc / 目录 | title: 48 320 264 84; subtitle: 48 420 264 76; toc-item-1-title: 500 85 700 48; toc-item-1-desc: 500 141 700 50; toc-item-2-title: 500 230 700 48; toc-item-2-desc: 500 286 700 50; toc-item-3-title: 500 375 700 48; toc-item-3-desc: 500 431 700 50; toc-item-4-title: 500 520 700 48; toc-item-4-desc: 500 576 700 50 |
-| `03_chapter.svg` | 03-chapter / 章节过渡 | chapter-title: 64 570 1060 80; chapter-context: 64 80 548 400; chapter-figure: 670 90 546 390 |
-| `04a_content_figure.svg` | 04a-content-figure / 左文右图 | page-title: 40 42 1095 54; source: 40 693 1100 27; page-num: 1174 693 66 27; content-area: 64 202 390 410; figure-area: 524 222 668 328; figure-caption: 500 599 716 50; nav-1: 20 1 184 28; nav-2: 230 1 184 28; nav-3: 440 1 184 28; nav-4: 650 1 184 28 |
-| `04b_content_wide.svg` | 04b-content-wide / 上图下文 | page-title: 40 42 1095 54; source: 40 693 1100 27; page-num: 1174 693 66 27; figure-area: 90 222 1100 312; figure-caption: 64 582 1152 64; nav-1: 20 1 184 28; nav-2: 230 1 184 28; nav-3: 440 1 184 28; nav-4: 650 1 184 28 |
-| `04c_content_compare.svg` | 04c-content-compare / 双栏对照 | page-title: 40 42 1095 54; source: 40 693 1100 27; page-num: 1174 693 66 27; column-1-title: 64 200 548 48; column-1-body: 64 294 548 266; column-2-title: 668 200 548 48; column-2-body: 668 294 548 266; nav-1: 20 1 184 28; nav-2: 230 1 184 28; nav-3: 440 1 184 28; nav-4: 650 1 184 28 |
-| `04d_content_free.svg` | 04d-content-free / 自由内容 | page-title: 40 42 1095 54; source: 40 693 1100 27; page-num: 1174 693 66 27; content-area: 64 170 1152 470; nav-1: 20 1 184 28; nav-2: 230 1 184 28; nav-3: 440 1 184 28; nav-4: 650 1 184 28 |
-| `05_summary.svg` | 05-summary / 总结 | page-title: 48 320 264 84; content-area: 410 110 810 500 |
-| `06_references.svg` | 06-references / 参考文献 | page-title: 968 88 80 320; references: 80 94 800 540 |
-| `07_ending.svg` | 07-ending / 致谢与讨论 | thank-you: 64 230 1152 90; ending-subtitle: 80 350 1120 50; contact-info: 80 490 1120 50 |
+
+12 页共用母版 `academic`（简约学术 · 深蓝），按需要选用、重复或跳过：
+
+| File | Layout | 参考用途 |
+| --- | --- | --- |
+| `01_cover.svg` | 封面 | 校名 + 深蓝标题带 + 汇报人与日期 |
+| `02_toc.svg` | 目录 | 左蓝栏 + 右编号细线目录（条目数随章节改） |
+| `03_chapter.svg` | 章节过渡 | 浅蓝章节号、本节问题 + 底部深蓝标题带 |
+| `04a_content_figure.svg` | 左文右图 | 左边讲要点，右边放主图和图注 |
+| `04b_content_wide.svg` | 上图下文 | 宽幅架构图或大图 + 底部结论条 |
+| `04c_content_compare.svg` | 双栏对照 | 左右两栏对比方法、观点或双图 |
+| `04d_content_results.svg` | 实验与结果 | 左三线表或主图 + 右侧指标和结论 |
+| `04e_content_method.svg` | 公式与机制 | 上方公式/定理带 + 下方两栏解释 |
+| `04f_content_free.svg` | 自由内容 | 只有固定页框，中间完全自己排 |
+| `05_summary.svg` | 总结 | 左蓝栏 + 右侧结论、局限和想法 |
+| `06_references.svg` | 参考文献 | 宽文献区 + 右侧竖排标题 |
+| `07_ending.svg` | 致谢与讨论 | 校名 + 对称深蓝致谢带与联系信息 |
 
 ## VI. Assets
-images/ustc-emblem.png：科大蓝圆形校徽；images/ustc-wordmark.png：无阴影完整中英文校名标识。两者来源于 https://jbyang1987.github.io/ustclogo/图片.html ，保持原始比例与颜色。
+
+`images/ustc-emblem.png`（校徽）用于目录、章节、正文、总结、文献页；`images/ustc-wordmark.png`（校名）用于封面与尾页。保持原始比例和颜色。
 
 ## VII. Placeholder Overrides
-Frontmatter是完整token清单。参考文献PAGE_TITLE填入“参、考、文、献”四行；其余长正文左上对齐、按宽度换行。章节过渡图示可替换为概念图或章节关键问题。总结使用单一正文框自由组织贡献、局限与启发，不要求固定条数。参考文献过多可复制续页。
+
+占位符以各 SVG 为准。`{{SOURCE}}` 填本页论文出处、图号或短链接（可留空）；`{{PAGE_NUM}}` 写 `当前页/总页数`（含封面与尾页）；`{{NAV_1..N}}` 按实际章节改名并切换高亮；参考文献页 `{{PAGE_TITLE}}` 按「参/考/文/献」四行竖排。

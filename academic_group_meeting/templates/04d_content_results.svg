@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" data-pptx-master="academic" data-pptx-master-name="简约学术 · 深蓝" data-pptx-layout="04d-content-results" data-pptx-layout-name="实验与结果">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="active-tab" x="640" y="0" width="320" height="30" fill="#004098" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="title-band" x="0" y="30" width="1280" height="68" fill="#004098" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="footer-band" x="0" y="692" width="1280" height="28" fill="#004098" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="footer-details" x="640" y="692" width="640" height="28" fill="#DFEAF6" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="results-field" x="48" y="132" width="760" height="464" fill="#F4F7FB" stroke="#DCE5F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="metric-bg" x="840" y="132" width="392" height="126" fill="#F4F7FB" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="metric-accent" x="840" y="132" width="4" height="126" fill="#004098" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="findings-rule" x1="840" y1="280" x2="1232" y2="280" stroke="#D4DFEC" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="emblem-backing" cx="1221" cy="64" r="30" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="ustc-emblem" x="1194" y="37" width="54" height="54" href="../images/ustc-emblem.png" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="affiliation" x="24" y="712" font-size="17" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">大数据分析与应用安徽省重点实验室 · 认知智能全国重点实验室</text>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="2" data-pptx-bounds="48 40 1120 52"><text id="page-title-text" data-pptx-carrier="true" x="48" y="76" font-size="34" font-weight="bold" fill="#FFFFFF">{{PAGE_TITLE}}</text></g>
+<g id="source" data-pptx-placeholder="footer" data-pptx-idx="3" data-pptx-bounds="656 693 508 26"><text id="source-text" data-pptx-carrier="true" x="1164" y="712" font-size="17" fill="#004098" text-anchor="end">{{SOURCE}}</text></g>
+<g id="page-num" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="1176 693 80 26"><text id="page-num-text" data-pptx-carrier="true" x="1256" y="712" font-size="17" fill="#004098" text-anchor="end">{{PAGE_NUM}}</text></g>
+<g id="results-area" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="68 152 720 424"><text id="results-area-text" data-pptx-carrier="true" x="68" y="180" font-size="22" fill="#5C6F84">{{RESULTS_AREA}}</text></g>
+<g id="results-note" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="48 606 760 50"><text id="results-note-text" data-pptx-carrier="true" x="48" y="628" font-size="19" fill="#5C6F84">{{RESULTS_NOTE}}</text></g>
+<g id="key-metric" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="860 142 360 104"><text id="key-metric-text" data-pptx-carrier="true" x="860" y="182" font-size="32" font-weight="bold" fill="#004098">{{KEY_METRIC}}</text></g>
+<g id="findings" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="840 292 392 368"><text id="findings-text" data-pptx-carrier="true" x="840" y="320" font-size="23" fill="#1A2B3C">{{FINDINGS}}</text></g>
+<g id="nav-1" data-pptx-placeholder="body" data-pptx-idx="100" data-pptx-bounds="0 1 320 28"><text id="nav-1-text" data-pptx-carrier="true" x="160" y="21" font-size="19" fill="#4A627D" text-anchor="middle">{{NAV_1}}</text></g>
+<g id="nav-2" data-pptx-placeholder="body" data-pptx-idx="101" data-pptx-bounds="320 1 320 28"><text id="nav-2-text" data-pptx-carrier="true" x="480" y="21" font-size="19" fill="#4A627D" text-anchor="middle">{{NAV_2}}</text></g>
+<g id="nav-3" data-pptx-placeholder="body" data-pptx-idx="102" data-pptx-bounds="640 1 320 28"><text id="nav-3-text" data-pptx-carrier="true" x="800" y="21" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">{{NAV_3}}</text></g>
+<g id="nav-4" data-pptx-placeholder="body" data-pptx-idx="103" data-pptx-bounds="960 1 320 28"><text id="nav-4-text" data-pptx-carrier="true" x="1120" y="21" font-size="19" fill="#4A627D" text-anchor="middle">{{NAV_4}}</text></g>
+</svg>

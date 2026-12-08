@@ -1,4 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" data-pptx-master="academic" data-pptx-master-name="简约学术 · 深蓝" data-pptx-layout="05-summary" data-pptx-layout-name="总结">
-<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false" />
-<rect id="summary-rail" data-pptx-layer="layout" data-pptx-editable="false" x="0" y="0" width="360" height="720" fill="#004098" /><circle id="emblem-backing" cx="64.0" cy="64.0" r="34.0" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false" /><image id="ustc-emblem" x="32" y="32" width="64" height="64" href="../images/ustc-emblem.png" data-pptx-layer="layout" data-pptx-editable="false" /><g id="page-title" data-pptx-placeholder="title" data-pptx-idx="1" data-pptx-bounds="48 320 264 84"><text id="page_title-text" data-pptx-carrier="true" x="48" y="364" font-size="44" fill="#FFFFFF" font-weight="bold">{{PAGE_TITLE}}</text></g><g id="content-area" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="410 110 810 500"><text id="content_area-text" data-pptx-carrier="true" x="410" y="138" font-size="28" fill="#172B43">{{CONTENT_AREA}}</text></g></svg>
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" data-pptx-master="academic" data-pptx-master-name="简约学术 · 深蓝" data-pptx-layout="05-summary" data-pptx-layout-name="总结">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="summary-rail" x="0" y="0" width="356" height="720" fill="#004098" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="emblem-backing" cx="80" cy="72" r="35" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="ustc-emblem" x="48" y="40" width="64" height="64" href="../images/ustc-emblem.png" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="summary-rule" x1="48" y1="364" x2="104" y2="364" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="1" data-pptx-bounds="48 282 264 74"><text id="page-title-text" data-pptx-carrier="true" x="48" y="334" font-size="44" font-weight="bold" fill="#FFFFFF">{{PAGE_TITLE}}</text></g>
+<g id="subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="3" data-pptx-bounds="48 380 264 84"><text id="subtitle-text" data-pptx-carrier="true" x="48" y="408" font-size="22" fill="#D6E4F5">{{SUBTITLE}}</text></g>
+<g id="content-area" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="420 96 812 544"><text id="content-area-text" data-pptx-carrier="true" x="420" y="126" fill="#1A2B3C">{{CONTENT_AREA}}</text></g>
+</svg>
